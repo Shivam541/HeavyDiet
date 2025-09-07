@@ -1,0 +1,9 @@
+Let's start writing the code step by step, file by file slowly like you are helping me setup, build , learn and test the application.
+
+Let's start building our web app frontend step by step, component by component.
+
+Please create a complete plan and let's start.
+
+Let's do it in a way like an actual dev would do, they will work on the app functionality by funtionality, keep testing and building it.
+
+

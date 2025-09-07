@@ -1,0 +1,169 @@
+.appContainer {
+  min-height: 100vh;
+  background-color: #0d0c1d;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  padding: 1.5rem;
+}
+
+.heroSection {
+  width: 100%;
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.heroCard {
+  position: relative;
+  z-index: 10;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  backdrop-filter: blur(8px);
+  background-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease-in-out;
+  transform: scale(1);
+  overflow: hidden;
+}
+
+.heroCard:hover {
+  transform: scale(1.01);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.heroGradient {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to bottom right, #38bdf8, #8b5cf6);
+  opacity: 0.2;
+  transform: rotate(-12deg) scale(1.5);
+}
+
+.heroContent {
+  position: relative;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  background-image: linear-gradient(to right, #4ee0a9, #38bdf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.heroTagline {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #d1d5db;
+  font-style: italic;
+}
+
+/* Media Query for larger screens (e.g., tablet and desktop) */
+@media (min-width: 768px) {
+  .appContainer {
+    padding: 3rem;
+  }
+
+  .heroTitle {
+    font-size: 4rem;
+  }
+}
+
+.navBar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem auto 3rem;
+
+}
+
+.navButton {
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #d1d5db;
+  border: none;
+  cursor: pointer;
+}
+
+.navButton:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.navButtonActive {
+  background-color: #2563eb;
+  color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: scale(1.05);
+}
+
+.dishGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+/* New Styles for the fixed cart button */
+.cartButton {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  background-color: #4ee0a9;
+  color: #0d0c1d;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease-in-out, background-color 0.2s;
+  z-index: 50;
+}
+
+.cartButton:hover {
+  transform: scale(1.1);
+}
+
+.cartButton svg {
+  stroke: #0d0c1d;
+}
+
+.cartItemCount {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: #ef4444;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Media Query for larger screens (e.g., tablet and desktop) */
+@media (min-width: 1000px) {
+  .navBar{
+    gap:3rem;
+  }
+
+  .navButton{
+    font-weight: 800;
+    font-size: 1.5rem;
+  }
+
+}
