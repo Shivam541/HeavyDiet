@@ -1,0 +1,154 @@
+/* src/styles/DishDetailModal.module.css */
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.modalContent {
+  position: relative;
+  background: #1a1a2e;
+  color: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5), 0 20px 40px rgba(0, 0, 0, 0.3);
+  max-width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  animation: slideIn 0.3s ease-out;
+}
+
+@media (min-width: 768px) {
+  .modalContent {
+    flex-direction: row;
+    max-width: 800px;
+  }
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  z-index: 101;
+}
+
+.closeButton:hover {
+  transform: rotate(90deg);
+}
+
+.modalImage {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  object-fit: cover;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .modalImage {
+    width: 50%;
+    margin-right: 2rem;
+    margin-bottom: 0;
+  }
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dishName {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #4ee0a9;
+  margin-bottom: 0.5rem;
+}
+
+.dishDescription {
+  font-size: 1.125rem;
+  color: #d1d5db;
+  margin-bottom: 1rem;
+}
+
+.ingredientsContainer {
+  margin-bottom: 1.5rem;
+}
+
+.ingredientsTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #38bdf8;
+}
+
+.ingredientsList {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ingredientsList li {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+}
+
+.dishPrice {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #4ee0a9;
+  margin-bottom: 1rem;
+}
+
+.addToCartButton {
+  width: 100%;
+  padding: 1rem 2rem;
+  background-color: #2563eb;
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.addToCartButton:hover {
+  background-color: #3b82f6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { transform: translateY(50px) scale(0.95); opacity: 0; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}

@@ -1,0 +1,29 @@
+Please Help me create a tech spec with basic requirements for a spring boot and react application for this app. create separate for frontend and backend.
+
+There should be these capabilities in the App. I have named it Heavy Diet. The scale is very minimal which is around 1000 Transactions per day, so the requirements are not very huge.
+
+Like 1000 order per day.
+
+
+
+there should be 2 panels, Admin panel, where I am the merchant and a user panel where users can see and transact.
+
+I should be able to list my dishes, from the admin panel available based on the store
+
+Dishes will have price, logo let's say store in resources on backend in the app itself because the app is small for now, nutrient breakdown(protein, carbs, fats etc), ingredients
+
+just in case If i open a branch in another location, there should be a branch level information in the Admin panel, like store level information, transactions, start date, total revenue, revenue per month etc, or make another behaviour on screen like not necssarily store it in db, but query it at runtime or aggregate it from somewhere else.
+
+There should be an option to filter from snacks, main course, deserts/sweets.
+
+there should be an option to pay online, let's say using paytm(example). Let's pick which is cheap and scalable.
+
+there should be an option to authenticate using google ID.
+
+There should be an option to schedule a pickup for a dish, let's say user can say that they will be coming in 10 minutes, and our chef will start preparing the dish.
+
+There should be an option to select the type, like pickup the dish yourself, or eat there only. We will think about delivery later, because then it will still not happen on our site, it will be merchant system. So that's separate.
+
+
+
+And add some more essentials if I miss anything, it is a small app so we don't need over detailed or something, simile glassmorphic design for FE which shows dishes and info as beautiful glass panels and backend APIs to support everything.
